@@ -1,6 +1,6 @@
 In order to run the game you need to do the following steps:
 
-clone this GitHub repository https://github.com/Almog-David/OOP_Ex4.git or download the ZIP codes.
+clone this GitHub repository https://github.com/GeroNir/OOP_Ex4.git or download the ZIP codes.
 
 Install all of the settings in requirements.txt.
 
