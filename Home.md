@@ -1,3 +1,3 @@
-Welcome to the OOP_Ex04 wiki! This project is used for an implementation of a directed Weighted Graph in python language.
+This project is used for an implementation of a directed Weighted Graph in python language.
 
-![Pokemon](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhe.wikipedia.org%2Fwiki%2F%25D7%25A4%25D7%2595%25D7%25A7%25D7%2599%25D7%259E%25D7%2595%25D7%259F_(%25D7%2590%25D7%25A0%25D7%2599%25D7%259E%25D7%2594)&psig=AOvVaw2Impb313Sd6SFzRjKdfBFm&ust=1641575872480000&source=images&cd=vfe&ved=0CAsQjRxqFwoTCPi1wujQnfUCFQAAAAAdAAAAABAG)
+![Pokemon](https://upload.wikimedia.org/wikipedia/commons/9/98/International_Pok%C3%A9mon_logo.svg)
