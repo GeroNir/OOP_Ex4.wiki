@@ -10,4 +10,4 @@ In the Terminal window write the following line: java -jar Ex4_Server_v0.0.jar a
 
 After you activate the client/server, open the student_code class and run the program.
 
-The game begin! enjoy :smile:
+Enjoy the game!
